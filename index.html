@@ -270,7 +270,8 @@ details.more[open]>summary{margin-bottom:8px}
 /* ===== Tab edisi & sub-tab ===== */
 .edtabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 18px;position:sticky;top:0;z-index:15;background:var(--bg);padding:10px 0}
 .edtab{font:600 15px/1.2 "Poppins",sans-serif;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;padding:12px 10px;cursor:pointer}
-.edtab .flag{font-size:18px;margin-right:4px}
+.edtab .flag{width:30px;height:20px;flex:none;margin-right:8px;border-radius:3px;box-shadow:0 1px 2px #0003}
+label.edtab{gap:0}
 .edtab.on{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
 .subtabs{display:flex;gap:6px;margin:0 0 26px;border-bottom:2px solid var(--line)}
 .subtab{flex:1;font:600 14px/1.25 "Poppins",sans-serif;border:0;background:none;color:var(--muted);padding:12px 6px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
@@ -288,9 +289,9 @@ html:not(.js) body:has(#sub-id-a:checked) [for="sub-id-a"],html:not(.js) body:ha
 .bundle-list{display:grid;gap:12px}
 /* Edisi Malaysia: hijau */
 html.ed-my #bankBox,html:has(#edr-my:checked) #bankBox{display:none}
-html.ed-my,html:has(#edr-my:checked){--bg:#EAF2EC;--ink:#17402F;--muted:#55705F;--paper:#FAFFFB;--line:#CADDCF;--accent:#1F6B4A;--accent-ink:#FFFFFF;--gold:#D9A441;--field:#F3F9F4}
-@media (prefers-color-scheme:dark){html.ed-my:not([data-theme="light"]),html:not([data-theme="light"]):has(#edr-my:checked){--bg:#0E2219;--ink:#E3F1E7;--muted:#A3C2AE;--paper:#16301F;--line:#2B4C38;--accent:#6FD3A0;--accent-ink:#0E2219;--field:#13291C}}
-html.ed-my .book .b,html:has(#edr-my:checked) .book .b{background:#1F6B4A}
+html.ed-my,html:has(#edr-my:checked){--bg:#FBF3E2;--ink:#3A2A12;--muted:#7A6443;--paper:#FFFDF7;--line:#EBDAB6;--accent:#9C6A1C;--accent-ink:#FFFFFF;--gold:#C8963E;--field:#FDF8EC}
+@media (prefers-color-scheme:dark){html.ed-my:not([data-theme="light"]),html:not([data-theme="light"]):has(#edr-my:checked){--bg:#1E1609;--ink:#F5E9D0;--muted:#CDB68C;--paper:#2A1F0E;--line:#4A3A1C;--accent:#E3B25E;--accent-ink:#1E1609;--field:#251B0B}}
+html.ed-my .book .b,html:has(#edr-my:checked) .book .b{background:#9C6A1C}
 </style>
 </head>
 <body>
@@ -298,8 +299,8 @@ html.ed-my .book .b,html:has(#edr-my:checked) .book .b{background:#1F6B4A}
 <input type="radio" class="tabr" name="edr" id="edr-id" checked><input type="radio" class="tabr" name="edr" id="edr-my"><input type="radio" class="tabr" name="sub-id" id="sub-id-a" checked><input type="radio" class="tabr" name="sub-id" id="sub-id-b"><input type="radio" class="tabr" name="sub-my" id="sub-my-a" checked><input type="radio" class="tabr" name="sub-my" id="sub-my-b">
   <p class="brand">Kedamazbuth Bookstore</p>
   <nav class="edtabs" role="tablist">
-    <label for="edr-id" class="edtab on" data-ed-btn="id"><span class="flag">🇮🇩</span> Pelajar Indonesia</label>
-    <label for="edr-my" class="edtab" data-ed-btn="my"><span class="flag">🇲🇾</span> Pelajar Malaysia</label>
+    <label for="edr-id" class="edtab on" data-ed-btn="id"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="10" fill="#E70011"/><rect y="10" width="30" height="10" fill="#FFF"/><rect width="30" height="20" fill="none" stroke="#0002" stroke-width=".8"/></svg> Pelajar Indonesia</label>
+    <label for="edr-my" class="edtab" data-ed-btn="my"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect y="0.000" width="30" height="1.429" fill="#CC0001"/><rect y="1.429" width="30" height="1.429" fill="#FFF"/><rect y="2.857" width="30" height="1.429" fill="#CC0001"/><rect y="4.286" width="30" height="1.429" fill="#FFF"/><rect y="5.714" width="30" height="1.429" fill="#CC0001"/><rect y="7.143" width="30" height="1.429" fill="#FFF"/><rect y="8.571" width="30" height="1.429" fill="#CC0001"/><rect y="10.000" width="30" height="1.429" fill="#FFF"/><rect y="11.429" width="30" height="1.429" fill="#CC0001"/><rect y="12.857" width="30" height="1.429" fill="#FFF"/><rect y="14.286" width="30" height="1.429" fill="#CC0001"/><rect y="15.714" width="30" height="1.429" fill="#FFF"/><rect y="17.143" width="30" height="1.429" fill="#CC0001"/><rect y="18.571" width="30" height="1.429" fill="#FFF"/><rect width="15" height="11.43" fill="#010066"/><circle cx="5.6" cy="5.7" r="4.1" fill="#FC0"/><circle cx="6.8" cy="5.7" r="3.5" fill="#010066"/><polygon points="10.20,2.70 10.50,4.38 11.50,3.00 11.04,4.64 12.55,3.83 11.42,5.11 13.12,5.03 11.55,5.70 13.12,6.37 11.42,6.29 12.55,7.57 11.04,6.76 11.50,8.40 10.50,7.02 10.20,8.70 9.90,7.02 8.90,8.40 9.36,6.76 7.85,7.57 8.98,6.29 7.28,6.37 8.85,5.70 7.28,5.03 8.98,5.11 7.85,3.83 9.36,4.64 8.90,3.00 9.90,4.38" fill="#FC0"/><rect width="30" height="20" fill="none" stroke="#0002" stroke-width=".8"/></svg> Pelajar Malaysia</label>
   </nav>
   <script>(function(){var d=document;d.documentElement.classList.add("js");function on(ed){var r=d.getElementById("edr-"+ed);if(r)r.checked=true;d.documentElement.classList.toggle("ed-my",ed==="my");d.querySelectorAll("[data-ed-btn]").forEach(function(x){x.classList.toggle("on",x.getAttribute("data-ed-btn")===ed)});d.querySelectorAll(".edition").forEach(function(x){x.hidden=x.getAttribute("data-ed")!==ed})}
 d.addEventListener("click",function(e){if(window.__edFull)return;var t=e.target.closest&&e.target.closest("[data-ed-btn],.subtab");if(!t)return;if(t.hasAttribute("data-ed-btn")){window.__edQ=t.getAttribute("data-ed-btn");on(window.__edQ)}else{var E=t.closest(".edition");E.querySelectorAll(".subtab").forEach(function(b){b.classList.toggle("on",b===t)});E.querySelectorAll(".subpane").forEach(function(p){p.hidden=p.getAttribute("data-pane")!==t.getAttribute("data-sub")});var q=d.getElementById(t.getAttribute("for"));if(q)q.checked=true}});
